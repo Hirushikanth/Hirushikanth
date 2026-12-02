@@ -10,12 +10,12 @@ Software engineer in Batticaloa, Sri Lanka. I build tools that make hidden syste
 
 ## Work
 
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| **[Atmos Theater Visualizer](https://github.com/Hirushikanth/Theater-Simulator)** | Decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC, then draws every object in a 7.1.4 room at display rate. | `Electron` `React` `Three.js` |
-| **[FactCheck AI](https://github.com/Hirushikanth/FactCheck-AI)** | Five agents split text into claims, retrieve web evidence, verify each claim, and return evidence-grounded verdicts with source URLs. | `Python` `FastAPI` `LangGraph` `Ollama` |
-| **[Tally](https://github.com/Hirushikanth/Tally)** | Group expenses stored as immutable ledger entries with a zero-sum invariant, so every balance stays provable. | `NestJS` `Prisma` `PostgreSQL` |
-| **Theater Simulator** | The native Rust prototype behind the visualizer: wgpu rendering, egui controls, CPAL audio. Not public. | `Rust` `wgpu` `egui` |
+| Project | What it does |
+| :-- | :-- |
+| **[Atmos Theater Visualizer](https://github.com/Hirushikanth/Theater-Simulator)**<br>`Electron` `React` `Three.js` | Decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC, then draws every object in a 7.1.4 room at display rate. |
+| **[FactCheck AI](https://github.com/Hirushikanth/FactCheck-AI)**<br>`Python` `FastAPI` `LangGraph` `Ollama` | Five agents split text into claims, retrieve web evidence, verify each claim, and return evidence-grounded verdicts with source URLs. |
+| **[Tally](https://github.com/Hirushikanth/Tally)**<br>`NestJS` `Prisma` `PostgreSQL` | Group expenses stored as immutable ledger entries with a zero-sum invariant, so every balance stays provable. |
+| **Theater Simulator**<br>`Rust` `wgpu` `egui` | The native Rust prototype behind the visualizer: wgpu rendering, egui controls, CPAL audio. Not public. |
 
 ### Also built
 
@@ -38,4 +38,4 @@ Software engineer in Batticaloa, Sri Lanka. I build tools that make hidden syste
 
 ## Contact
 
-The fastest way to reach me is [email](mailto:hirushi123m@gmail.com). I'm also on [LinkedIn](https://www.linkedin.com/in/hirushikanth/). I'm always up for a conversation about audio tooling, local AI, or systems where correctness matters.
+The fastest way to reach me is [email](mailto:hirushi123m@gmail.com). I'm also on [LinkedIn](https://www.linkedin.com/in/hirushikanth/). I'm always up for a conversation about audio tooling, local AI, or systems where correctness matters. Off the clock, I'm usually reading about home theater, audio codecs, or the Colombo Stock Exchange.
