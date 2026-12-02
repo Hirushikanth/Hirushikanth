@@ -10,10 +10,10 @@ I came to software through graphic design, which is probably why I care about ho
 
 | Project | What it does |
 | :-- | :-- |
-| **[Atmos Theater Visualizer](https://github.com/Hirushikanth/Theater-Simulator)**<br>`Electron` `React` `Three.js` | Decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC, then draws every object in a 7.1.4 room at display rate. |
-| **[FactCheck AI](https://github.com/Hirushikanth/FactCheck-AI)**<br>`Python` `FastAPI` `LangGraph` `Ollama` | Five agents split text into claims, retrieve web evidence, verify each claim, and return evidence-grounded verdicts with source URLs. |
-| **[Tally](https://github.com/Hirushikanth/Tally)**<br>`NestJS` `Prisma` `PostgreSQL` | Group expenses stored as immutable ledger entries with a zero-sum invariant, so every balance stays provable. |
-| **Theater Simulator**<br>`Rust` `wgpu` `egui` | The native Rust prototype behind the visualizer: wgpu rendering, egui controls, CPAL audio. Not public. |
+| **[Atmos Theater Visualizer](https://github.com/Hirushikanth/Theater-Simulator)** | An Electron and Three.js desktop app that decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC, then draws every object in a 7.1.4 room at display rate. |
+| **[FactCheck AI](https://github.com/Hirushikanth/FactCheck-AI)** | Five agents built with FastAPI, LangGraph and local Ollama models split text into claims, retrieve web evidence and return verdicts with source URLs. |
+| **[Tally](https://github.com/Hirushikanth/Tally)** | A NestJS and PostgreSQL ledger for group expenses, where immutable entries and a zero-sum invariant keep every balance provable. |
+| **Theater Simulator** | The native Rust prototype behind the visualizer, built on wgpu, egui and CPAL. Not public. |
 
 ### Also built
 
