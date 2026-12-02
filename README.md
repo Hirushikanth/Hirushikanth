@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer from Batticaloa, Sri Lanka 🇱🇰** with a BSc (Hons) in Software Engineering (Cardiff Metropolitan University programme, ICBT Campus Colombo). I like understanding how things work under the hood, and I work across the whole stack: interfaces, APIs, data modelling, architecture, and the systems behind an application.
+I'm a **Software Engineer from Batticaloa, Sri Lanka 🇱🇰**. I studied Software Engineering at Cardiff Metropolitan University (ICBT Campus Colombo), and I like understanding how things work under the hood. I work across the whole stack: interfaces, APIs, data modelling, architecture, and the systems behind an application.
 
 My background also includes **graphic design** (NVQ Level 4), which is probably why my projects share a recognisable look: dark, cinematic, glassy, with gold accents.
 
@@ -68,20 +68,21 @@ impl Hirushikanth {
       <h3>🎬 <a href="https://github.com/Hirushikanth/Theater-Simulator">Dolby Atmos Theater Visualizer</a> &nbsp;<sub>⭐ Featured</sub></h3>
       <p>A desktop <b>object-based audio visualizer</b> that decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC streams and renders every object in real time on screen. The <b>successor</b> to my Rust-based Theater Simulator, rebuilt on a web-tech desktop stack.</p>
       <p>
-        <img src="https://img.shields.io/badge/Electron-362C39?style=flat-square&logo=electron&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/Three.js-362C39?style=flat-square&logo=threedotjs&logoColor=CBA979"/>
+        <img src="https://img.shields.io/badge/Electron-362C39?style=flat-square&logo=electron&logoColor=CBA979" alt="Electron"/>
+        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
+        <img src="https://img.shields.io/badge/Three.js-362C39?style=flat-square&logo=threedotjs&logoColor=CBA979" alt="Three.js"/>
       </p>
+      <p><sub>Unofficial, educational-use project · not affiliated with Dolby Laboratories.</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/Hirushikanth/FactCheck-AI">FactCheck AI</a></h3>
-      <p>My final year project: an autonomous <b>multi-agent fact-checking system</b> (Extractor, Verifier, Reporter, Dialogue, Orchestrator) running on <b>locally hosted LLMs</b> on a single 8 GB GPU.</p>
+      <p>My final year project: an autonomous <b>multi-agent fact-checking system</b> (Extractor, Verifier, Reporter, Dialogue, Orchestrator) running entirely on <b>locally hosted LLMs</b> via Ollama.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-362C39?style=flat-square&logo=python&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/FastAPI-362C39?style=flat-square&logo=fastapi&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/LangGraph-362C39?style=flat-square&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/Ollama-362C39?style=flat-square&logo=ollama&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979"/>
+        <img src="https://img.shields.io/badge/Python-362C39?style=flat-square&logo=python&logoColor=CBA979" alt="Python"/>
+        <img src="https://img.shields.io/badge/FastAPI-362C39?style=flat-square&logo=fastapi&logoColor=CBA979" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/LangGraph-362C39?style=flat-square&logoColor=CBA979" alt="LangGraph"/>
+        <img src="https://img.shields.io/badge/Ollama-362C39?style=flat-square&logo=ollama&logoColor=CBA979" alt="Ollama"/>
+        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
       </p>
     </td>
   </tr>
@@ -90,20 +91,20 @@ impl Hirushikanth {
       <h3>💸 <a href="https://github.com/Hirushikanth/Tally">Tally</a></h3>
       <p>A collaborative group expense tracker with a <b>double-entry-inspired, immutable event ledger</b>. A zero-sum invariant across members keeps every balance provable.</p>
       <p>
-        <img src="https://img.shields.io/badge/NestJS-362C39?style=flat-square&logo=nestjs&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/Prisma-362C39?style=flat-square&logo=prisma&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-362C39?style=flat-square&logo=postgresql&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979"/>
+        <img src="https://img.shields.io/badge/NestJS-362C39?style=flat-square&logo=nestjs&logoColor=CBA979" alt="NestJS"/>
+        <img src="https://img.shields.io/badge/Prisma-362C39?style=flat-square&logo=prisma&logoColor=CBA979" alt="Prisma"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-362C39?style=flat-square&logo=postgresql&logoColor=CBA979" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>Theater Simulator (Rust) &nbsp;<sub>🧪 Predecessor</sub></h3>
       <p>The native Rust experiments that came before the Visualizer: a lightweight <b>spatial-audio player and theater simulation</b> built directly on wgpu, egui and CPAL. Not public yet.</p>
       <p>
-        <img src="https://img.shields.io/badge/Rust-362C39?style=flat-square&logo=rust&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/wgpu-362C39?style=flat-square&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/egui-362C39?style=flat-square&logoColor=CBA979"/>
-        <img src="https://img.shields.io/badge/CPAL-362C39?style=flat-square&logoColor=CBA979"/>
+        <img src="https://img.shields.io/badge/Rust-362C39?style=flat-square&logo=rust&logoColor=CBA979" alt="Rust"/>
+        <img src="https://img.shields.io/badge/wgpu-362C39?style=flat-square&logoColor=CBA979" alt="wgpu"/>
+        <img src="https://img.shields.io/badge/egui-362C39?style=flat-square&logoColor=CBA979" alt="egui"/>
+        <img src="https://img.shields.io/badge/CPAL-362C39?style=flat-square&logoColor=CBA979" alt="CPAL"/>
       </p>
     </td>
   </tr>
@@ -111,9 +112,9 @@ impl Hirushikanth {
 
 ### 🧪 More Experiments
 
-- 🧰 **`mediaxtract`** · a CLI tool for bitstream demuxing.
-- 🔮 **Vedic Horoscope App** · Python/FastAPI and React/TypeScript, with Kundali Matching (Ashta Koota Milan) implemented to high mathematical precision.
-- 📊 **Algorithm Visualizer** · React frontend with a plain Java backend, an early learning project.
+- 🧰 **`mediaxtract`** · a CLI tool for bitstream demuxing (private for now).
+- 🔮 **[Vedic Horoscope App](https://github.com/Hirushikanth/Horoscope)** · Python/FastAPI and React/TypeScript, with **Kalyana Porutham** marriage matching — all 11 checks and 10-point scoring, computed from the NASA JPL DE440 ephemeris via Skyfield.
+- 📊 **[Algorithm Visualizer](https://github.com/Hirushikanth/algorithmVisualizer)** · React 19 + Vite frontend with a Java 17 / Spring Boot backend — an early learning project.
 
 ---
 
@@ -147,12 +148,12 @@ impl Hirushikanth {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hirushikanth&show_icons=true&hide_border=true&title_color=CBA979&icon_color=857589&text_color=E8DFD5&bg_color=171919&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirushikanth&layout=compact&hide_border=true&title_color=CBA979&text_color=E8DFD5&bg_color=171919&langs_count=8" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hirushikanth&theme=tokyonight" alt="GitHub profile summary: repositories, stars, commits, pull requests, issues and contributions" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=171919&stroke=362C39&ring=CBA979&fire=CBA979&currStreakLabel=CBA979&currStreakNum=E8DFD5&sideNums=E8DFD5&sideLabels=857589&dates=857589" alt="Contribution streak" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hirushikanth&theme=tokyonight" alt="Most used languages by commit"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hirushikanth&theme=tokyonight" alt="Most used languages by repository"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hirushikanth&bg_color=171919&color=CBA979&line=CBA979&point=E8DFD5&area=true&area_color=857589&hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=1A1B27&stroke=363A4A&ring=CBA979&fire=CBA979&currStreakLabel=CBA979&currStreakNum=E8DFD5&sideNums=E8DFD5&sideLabels=9C8CA2&dates=9C8CA2" alt="Contribution streak"/>
 
 </div>
 
