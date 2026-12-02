@@ -2,11 +2,9 @@
 
 Software engineer in Batticaloa, Sri Lanka. I build tools that make hidden systems visible: object audio moving through a room, balances moving through a ledger, claims moving through a verification pipeline.
 
+I came to software through graphic design, which is probably why I care about how a tool reads as much as how it computes.
+
 [Email](mailto:hirushi123m@gmail.com) / [GitHub](https://github.com/Hirushikanth) / [LinkedIn](https://www.linkedin.com/in/hirushikanth/)
-
-<a href="https://github.com/Hirushikanth/Theater-Simulator"><img src="assets/atmos-visualizer.webp" alt="The Atmos Theater Visualizer window showing a 7.1.4 theater plan with fifteen object positions, a spatial energy meter, and X, Y and Z coordinates for each object." width="100%"></a>
-
-<sub>Atmos Theater Visualizer reading a DAMF master: 25 channels, 15 objects placed in a 7.1.4 room.</sub>
 
 ## Work
 
