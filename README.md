@@ -6,9 +6,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171919,55:362C39,100:CBA979&height=210&section=header&text=Hirushikanth&fontColor=E8DFD5&fontSize=60&fontAlignY=38&desc=Software%20Engineer%20·%20Full-Stack%20·%20AI%20Systems%20·%20Audio%20Tech&descColor=CBA979&descAlignY=58&descSize=18" alt="Header" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=CBA979&center=true&vCenter=true&width=760&lines=Turning+ideas+into+working+software.;Local+LLMs+%C2%B7+multi-agent+systems+%C2%B7+backend+architecture.;Spatial+audio%2C+from+codecs+to+the+screen.;Ledgers%2C+bitstreams%2C+and+cinematic+dark+UIs.;Building+with+curiosity+and+engineering+discipline." alt="Typing intro" />
+<img src="assets/header.svg" alt="Hirushikanth — Software Engineer · Full-Stack · AI Systems · Audio Tech. Turning ideas into working software." width="100%"/>
 
 <br/>
 
