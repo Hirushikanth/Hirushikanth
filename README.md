@@ -21,6 +21,7 @@ Software engineer in Batticaloa, Sri Lanka. I build tools that make hidden syste
 
 - [Horoscope](https://github.com/Hirushikanth/Horoscope) computes Vedic charts and Kalyana Porutham matching from the JPL DE440 ephemeris.
 - [Algorithm Visualizer](https://github.com/Hirushikanth/algorithmVisualizer) visualizes sorting algorithms on React 19 and Spring Boot.
+- [NASA Horizons Orbital Calculator](https://github.com/Hirushikanth/NASA-Horizons-Orbital-Calculator) plots orbits from JPL Horizons ephemerides.
 - `mediaxtract` is a private CLI for demuxing audio bitstreams.
 
 ## Toolbox
