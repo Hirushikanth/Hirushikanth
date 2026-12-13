@@ -1,6 +1,6 @@
 <!--
-  NOCTURNE AMETHYST
-  Obsidian #171919 · Raised #362C39 · Ivory #E8DFD5 · Gold #CBA979 · Lilac #857589
+  COPPER TIDE
+  Ink #0A0F14 · Deep #0F3D3E · Teal #2E6F73 · Mist #7FB3B8 · Cream #FCE9D8 · Copper #A14E22
 -->
 
 <!-- ═══════════════ HEADER ═══════════════ -->
@@ -10,11 +10,11 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hirushikanth-362C39?style=for-the-badge&logo=github&logoColor=E8DFD5)](https://github.com/Hirushikanth)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-857589?style=for-the-badge&logo=linkedin&logoColor=171919)](https://www.linkedin.com/in/hirushikanth/)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-CBA979?style=for-the-badge&logo=gmail&logoColor=171919)](mailto:hirushi123m@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Hirushikanth-0F3D3E?style=for-the-badge&logo=github&logoColor=FCE9D8)](https://github.com/Hirushikanth)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2E6F73?style=for-the-badge&logo=linkedin&logoColor=FCE9D8)](https://www.linkedin.com/in/hirushikanth/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-A14E22?style=for-the-badge&logo=gmail&logoColor=FCE9D8)](mailto:hirushi123m@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=Hirushikanth&style=flat-square&color=CBA979&labelColor=362C39&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=Hirushikanth&style=flat-square&color=A14E22&labelColor=0F3D3E&label=PROFILE+VIEWS)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 I'm a **Software Engineer from Batticaloa, Sri Lanka 🇱🇰**. I studied Software Engineering at Cardiff Metropolitan University (ICBT Campus Colombo), and I like understanding how things work under the hood. I work across the whole stack: interfaces, APIs, data modelling, architecture, and the systems behind an application.
 
-My background also includes **graphic design** (NVQ Level 4), which is probably why my projects share a recognisable look: dark, cinematic, glassy, with gold accents.
+My background also includes **graphic design** (NVQ Level 4), which is probably why my projects share a recognisable look: dark, cinematic, glassy, with copper and teal accents.
 
 ```rust
 struct Hirushikanth {
@@ -66,9 +66,9 @@ impl Hirushikanth {
       <h3>🎬 <a href="https://github.com/Hirushikanth/Theater-Simulator">Dolby Atmos Theater Visualizer</a> &nbsp;<sub>⭐ Featured</sub></h3>
       <p>A desktop <b>object-based audio visualizer</b> that decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC streams and renders every object in real time on screen. The <b>successor</b> to my Rust-based Theater Simulator, rebuilt on a web-tech desktop stack.</p>
       <p>
-        <img src="https://img.shields.io/badge/Electron-362C39?style=flat-square&logo=electron&logoColor=CBA979" alt="Electron"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
-        <img src="https://img.shields.io/badge/Three.js-362C39?style=flat-square&logo=threedotjs&logoColor=CBA979" alt="Three.js"/>
+        <img src="https://img.shields.io/badge/Electron-0F3D3E?style=flat-square&logo=electron&logoColor=7FB3B8" alt="Electron"/>
+        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
+        <img src="https://img.shields.io/badge/Three.js-0F3D3E?style=flat-square&logo=threedotjs&logoColor=7FB3B8" alt="Three.js"/>
       </p>
       <p><sub>Unofficial, educational-use project · not affiliated with Dolby Laboratories.</sub></p>
     </td>
@@ -76,11 +76,11 @@ impl Hirushikanth {
       <h3>🧠 <a href="https://github.com/Hirushikanth/FactCheck-AI">FactCheck AI</a></h3>
       <p>My final year project: an autonomous <b>multi-agent fact-checking system</b> (Extractor, Verifier, Reporter, Dialogue, Orchestrator) running entirely on <b>locally hosted LLMs</b> via Ollama.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-362C39?style=flat-square&logo=python&logoColor=CBA979" alt="Python"/>
-        <img src="https://img.shields.io/badge/FastAPI-362C39?style=flat-square&logo=fastapi&logoColor=CBA979" alt="FastAPI"/>
-        <img src="https://img.shields.io/badge/LangGraph-362C39?style=flat-square&logoColor=CBA979" alt="LangGraph"/>
-        <img src="https://img.shields.io/badge/Ollama-362C39?style=flat-square&logo=ollama&logoColor=CBA979" alt="Ollama"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
+        <img src="https://img.shields.io/badge/Python-0F3D3E?style=flat-square&logo=python&logoColor=7FB3B8" alt="Python"/>
+        <img src="https://img.shields.io/badge/FastAPI-0F3D3E?style=flat-square&logo=fastapi&logoColor=7FB3B8" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/LangGraph-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="LangGraph"/>
+        <img src="https://img.shields.io/badge/Ollama-0F3D3E?style=flat-square&logo=ollama&logoColor=7FB3B8" alt="Ollama"/>
+        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
       </p>
     </td>
   </tr>
@@ -89,20 +89,20 @@ impl Hirushikanth {
       <h3>💸 <a href="https://github.com/Hirushikanth/Tally">Tally</a></h3>
       <p>A collaborative group expense tracker with a <b>double-entry-inspired, immutable event ledger</b>. A zero-sum invariant across members keeps every balance provable.</p>
       <p>
-        <img src="https://img.shields.io/badge/NestJS-362C39?style=flat-square&logo=nestjs&logoColor=CBA979" alt="NestJS"/>
-        <img src="https://img.shields.io/badge/Prisma-362C39?style=flat-square&logo=prisma&logoColor=CBA979" alt="Prisma"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-362C39?style=flat-square&logo=postgresql&logoColor=CBA979" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/React-362C39?style=flat-square&logo=react&logoColor=CBA979" alt="React"/>
+        <img src="https://img.shields.io/badge/NestJS-0F3D3E?style=flat-square&logo=nestjs&logoColor=7FB3B8" alt="NestJS"/>
+        <img src="https://img.shields.io/badge/Prisma-0F3D3E?style=flat-square&logo=prisma&logoColor=7FB3B8" alt="Prisma"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-0F3D3E?style=flat-square&logo=postgresql&logoColor=7FB3B8" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>Theater Simulator (Rust) &nbsp;<sub>🧪 Predecessor</sub></h3>
       <p>The native Rust experiments that came before the Visualizer: a lightweight <b>spatial-audio player and theater simulation</b> built directly on wgpu, egui and CPAL. Not public yet.</p>
       <p>
-        <img src="https://img.shields.io/badge/Rust-362C39?style=flat-square&logo=rust&logoColor=CBA979" alt="Rust"/>
-        <img src="https://img.shields.io/badge/wgpu-362C39?style=flat-square&logoColor=CBA979" alt="wgpu"/>
-        <img src="https://img.shields.io/badge/egui-362C39?style=flat-square&logoColor=CBA979" alt="egui"/>
-        <img src="https://img.shields.io/badge/CPAL-362C39?style=flat-square&logoColor=CBA979" alt="CPAL"/>
+        <img src="https://img.shields.io/badge/Rust-0F3D3E?style=flat-square&logo=rust&logoColor=7FB3B8" alt="Rust"/>
+        <img src="https://img.shields.io/badge/wgpu-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="wgpu"/>
+        <img src="https://img.shields.io/badge/egui-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="egui"/>
+        <img src="https://img.shields.io/badge/CPAL-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="CPAL"/>
       </p>
     </td>
   </tr>
@@ -146,12 +146,12 @@ impl Hirushikanth {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hirushikanth&theme=tokyonight" alt="GitHub profile summary: repositories, stars, commits, pull requests, issues and contributions" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="GitHub profile summary: repositories, stars, commits, pull requests, issues and contributions" width="100%"/>
 
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hirushikanth&theme=tokyonight" alt="Most used languages by commit"/>
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hirushikanth&theme=tokyonight" alt="Most used languages by repository"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="Most used languages by commit"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="Most used languages by repository"/>
 
-<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=1A1B27&stroke=363A4A&ring=CBA979&fire=CBA979&currStreakLabel=CBA979&currStreakNum=E8DFD5&sideNums=E8DFD5&sideLabels=9C8CA2&dates=9C8CA2" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=0A0F14&stroke=0F3D3E&ring=A14E22&fire=A14E22&currStreakLabel=7FB3B8&currStreakNum=FCE9D8&sideNums=FCE9D8&sideLabels=7FB3B8&dates=7FB3B8" alt="Contribution streak"/>
 
 </div>
 
@@ -165,6 +165,6 @@ I'm always up for conversations about software, local AI, audio tech, or buildin
 
 > *"Curiosity-driven. Build-focused. Always improving."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CBA979,45:362C39,100:171919&height=120&section=footer" alt="Footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A14E22,45:0F3D3E,100:0A0F14&height=120&section=footer" alt="Footer" width="100%"/>
 
 </div>
