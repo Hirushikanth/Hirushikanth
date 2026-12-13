@@ -7,11 +7,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Hirushikanth"><img src="assets/header.svg" alt="Hirushikanth: Software Engineer. Full-Stack, AI Systems, Spatial Audio." width="100%"/></a>
+<img src="assets/header.svg" alt="Hirushikanth: Software Engineer. Full-Stack, AI Systems, Spatial Audio." width="100%"/>
 
 <img src="assets/intro.svg" alt="I build across the whole stack: interfaces, APIs, data models and the systems behind them. I like understanding how things work under the hood, and most of what I make is dark, cinematic and a little obsessive about detail." width="100%"/>
 
-<a href="https://github.com/Hirushikanth"><img src="assets/nav-github.svg" alt="GitHub" height="46"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/hirushikanth/"><img src="assets/nav-linkedin.svg" alt="LinkedIn" height="46"/></a>&nbsp;
 <a href="mailto:hirushi123m@gmail.com"><img src="assets/nav-email.svg" alt="Email" height="46"/></a>
 

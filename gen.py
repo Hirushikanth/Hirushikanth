@@ -303,7 +303,7 @@ def footer():
     save("footer.svg", svg(W, h, body, COMMON_DEFS))
 
 header(); intro()
-nav("github", "GitHub"); nav("linkedin", "LinkedIn"); nav("email", "Email", primary=True)
+nav("linkedin", "LinkedIn"); nav("email", "Email", primary=True)
 for n, num, t in [("about","01","About"),("projects","02","Featured Projects"),("experiments","03","More Experiments"),
                   ("stack","04","Tech Stack"),("education","05","Education"),("activity","06","GitHub Activity")]:
     heading(n, num, t)
