@@ -1,170 +1,122 @@
 <!--
-  COPPER TIDE
+  Palette — Copper Tide (complementary)
   Ink #0A0F14 · Deep #0F3D3E · Teal #2E6F73 · Mist #7FB3B8 · Cream #FCE9D8 · Copper #A14E22
+  Palette — Burnt Copper (signature)
+  #3B1F0E · #6A2E14 · #A14E22 · #D2693C · #E8A067 · #FCE9D8
+  Contrast on ink: cream 16.3:1 · mist 8.3:1 · ember 5.3:1 · copper 3.3:1 (display/lines only)
 -->
 
-<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="assets/header.svg" alt="Hirushikanth — Software Engineer · Full-Stack · AI Systems · Audio Tech. Turning ideas into working software." width="100%"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Hirushikanth-0F3D3E?style=for-the-badge&logo=github&logoColor=FCE9D8)](https://github.com/Hirushikanth)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2E6F73?style=for-the-badge&logo=linkedin&logoColor=FCE9D8)](https://www.linkedin.com/in/hirushikanth/)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-A14E22?style=for-the-badge&logo=gmail&logoColor=FCE9D8)](mailto:hirushi123m@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=Hirushikanth&style=flat-square&color=A14E22&labelColor=0F3D3E&label=PROFILE+VIEWS)
+<img src="assets/header.svg" width="100%" alt="Hirushikanth — software engineer. Object audio, local AI, ledgers."/>
 
 </div>
 
----
+Software engineer working on **object-based audio**, **local-first AI**, and **ledger-backed systems** — systems where correctness is enforced by the data model, not by convention.
 
-## 👨‍💻 About Me
+## 01 / Focus
 
-I'm a **Software Engineer from Batticaloa, Sri Lanka 🇱🇰**. I studied Software Engineering at Cardiff Metropolitan University (ICBT Campus Colombo), and I like understanding how things work under the hood. I work across the whole stack: interfaces, APIs, data modelling, architecture, and the systems behind an application.
+- **Full-stack systems** — typed APIs, relational models, and the boundaries between them.
+- **Local-first AI** — multi-agent pipelines on consumer hardware; no hosted inference.
+- **Object audio** — bitstream parsing and real-time spatial rendering.
 
-My background also includes **graphic design** (NVQ Level 4), which is probably why my projects share a recognisable look: dark, cinematic, glassy, with copper and teal accents.
+## 02 / Selected systems
 
-```rust
-struct Hirushikanth {
-    role:      &'static str,
-    focus:     Vec<&'static str>,
-    obsessed:  Vec<&'static str>,
-    learning:  Vec<&'static str>,
-    based_in:  &'static str,
-}
+### [Atmos Theater Visualizer](https://github.com/Hirushikanth/Theater-Simulator)
 
-impl Hirushikanth {
-    fn now() -> Self {
-        Self {
-            role:     "Software Engineer",
-            focus:    vec!["Full-Stack", "AI Agents", "Backend Systems"],
-            obsessed: vec!["Spatial Audio", "Home Theater Tech", "Clean Ledgers"],
-            learning: vec!["Rust", "Systems Programming", "Software Architecture"],
-            based_in: "Batticaloa, Sri Lanka",
-        }
-    }
-}
+`Electron` `React` `Three.js` `Rust · truehdd`
+
+Real-time 3D visualization of Dolby Atmos objects from three independent metadata paths: TrueHD DAMF, ADM BWF (118+ channels), and a hand-written E-AC-3 JOC OAMD bitstream parser.
+
+**Hard part** — one object model across three decode pipelines, with VBAP panning triangulated per speaker layout.
+
+<sub>MIT · <a href="https://github.com/Hirushikanth/Theater-Simulator/releases/latest">v1.1.0 release</a> · unofficial, educational — not affiliated with Dolby Laboratories</sub>
+
+### [FactCheck AI](https://github.com/Hirushikanth/FactCheck-AI)
+
+`Python` `FastAPI` `LangGraph` `Ollama` `React`
+
+Conversational fact-checking that decomposes text into atomic claims, retrieves evidence, and returns verdicts with confidence, rationale, and sources — all inference local.
+
+**Hard part** — five-agent graph with parallel per-claim verification, BM25 evidence ranking, domain-credibility tiers, and a search-provider fallback chain.
+
+<sub>SQLite session persistence · SSE pipeline streaming</sub>
+
+### [Tally](https://github.com/Hirushikanth/Tally)
+
+`NestJS` `Prisma` `PostgreSQL` `React 19`
+
+Collaborative expense ledger where every balance is derived from an append-only journal and never stored.
+
+**Hard part** — zero-sum and minimum-posting triggers, a refund-reference `CHECK`, and `UPDATE`/`DELETE` revoked from the runtime role.
+
+<sub><a href="https://tally-spa.vercel.app">live</a> · <a href="https://tally-api-f95d.onrender.com/health">api health</a> · <a href="https://github.com/Hirushikanth/Tally/blob/main/ACCOUNTING.md">accounting model</a></sub>
+
+## 03 / Architecture
+
+### Claim → evidence → verdict
+
+```mermaid
+flowchart LR
+  A["FastAPI · SSE"] --> O["Orchestrator"]
+  O --> E["Extractor"]
+  E -->|atomic claims| V["Verifier · per claim"]
+  W["Web evidence · BM25"] --> V
+  V --> R["Reporter"]
+  R --> D["Dialogue"]
 ```
 
-|  |  |
-|---|---|
-| 🔭 **Building** | Spatial-audio tools, AI fact-checking, and ledger-based finance apps |
-| 🤖 **Exploring** | Local LLMs on consumer hardware, multi-agent workflows, practical AI |
-| 🎧 **Geeking out on** | Audio codec internals (TrueHD, EAC-3, Atmos object metadata) and home theater tech |
-| 📈 **On the side** | Investing, with a focus on the Colombo Stock Exchange |
-| ⚙️ **Digging into** | Backend engineering, systems programming, architecture |
+### Bitstream → objects → room
 
----
+```mermaid
+flowchart LR
+  F["Container"] --> P{"probe"}
+  P -->|TrueHD| T["truehdd → DAMF"]
+  P -->|"E-AC-3 JOC"| J["OAMD parser"]
+  P -->|"ADM BWF"| X["axml + BW64"]
+  T --> O["Object trajectories"]
+  J --> O
+  X --> O
+  O --> R["Three.js scene"]
+  O --> V["VBAP panner"]
+```
 
-## 🚀 Featured Projects
+## 04 / Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/Hirushikanth/Theater-Simulator">Dolby Atmos Theater Visualizer</a> &nbsp;<sub>⭐ Featured</sub></h3>
-      <p>A desktop <b>object-based audio visualizer</b> that decodes TrueHD DAMF, ADM BWF and E-AC-3 JOC streams and renders every object in real time on screen. The <b>successor</b> to my Rust-based Theater Simulator, rebuilt on a web-tech desktop stack.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Electron-0F3D3E?style=flat-square&logo=electron&logoColor=7FB3B8" alt="Electron"/>
-        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
-        <img src="https://img.shields.io/badge/Three.js-0F3D3E?style=flat-square&logo=threedotjs&logoColor=7FB3B8" alt="Three.js"/>
-      </p>
-      <p><sub>Unofficial, educational-use project · not affiliated with Dolby Laboratories.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/Hirushikanth/FactCheck-AI">FactCheck AI</a></h3>
-      <p>My final year project: an autonomous <b>multi-agent fact-checking system</b> (Extractor, Verifier, Reporter, Dialogue, Orchestrator) running entirely on <b>locally hosted LLMs</b> via Ollama.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0F3D3E?style=flat-square&logo=python&logoColor=7FB3B8" alt="Python"/>
-        <img src="https://img.shields.io/badge/FastAPI-0F3D3E?style=flat-square&logo=fastapi&logoColor=7FB3B8" alt="FastAPI"/>
-        <img src="https://img.shields.io/badge/LangGraph-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="LangGraph"/>
-        <img src="https://img.shields.io/badge/Ollama-0F3D3E?style=flat-square&logo=ollama&logoColor=7FB3B8" alt="Ollama"/>
-        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💸 <a href="https://github.com/Hirushikanth/Tally">Tally</a></h3>
-      <p>A collaborative group expense tracker with a <b>double-entry-inspired, immutable event ledger</b>. A zero-sum invariant across members keeps every balance provable.</p>
-      <p>
-        <img src="https://img.shields.io/badge/NestJS-0F3D3E?style=flat-square&logo=nestjs&logoColor=7FB3B8" alt="NestJS"/>
-        <img src="https://img.shields.io/badge/Prisma-0F3D3E?style=flat-square&logo=prisma&logoColor=7FB3B8" alt="Prisma"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-0F3D3E?style=flat-square&logo=postgresql&logoColor=7FB3B8" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/React-0F3D3E?style=flat-square&logo=react&logoColor=7FB3B8" alt="React"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Theater Simulator (Rust) &nbsp;<sub>🧪 Predecessor</sub></h3>
-      <p>The native Rust experiments that came before the Visualizer: a lightweight <b>spatial-audio player and theater simulation</b> built directly on wgpu, egui and CPAL. Not public yet.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Rust-0F3D3E?style=flat-square&logo=rust&logoColor=7FB3B8" alt="Rust"/>
-        <img src="https://img.shields.io/badge/wgpu-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="wgpu"/>
-        <img src="https://img.shields.io/badge/egui-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="egui"/>
-        <img src="https://img.shields.io/badge/CPAL-0F3D3E?style=flat-square&logoColor=7FB3B8" alt="CPAL"/>
-      </p>
-    </td>
-  </tr>
-</table>
+**Languages** — TypeScript · Python · Java · Rust · C++ · C#
 
-### 🧪 More Experiments
+**Backend** — NestJS · FastAPI · Node · PostgreSQL · Prisma · SQLite
 
-- 🧰 **`mediaxtract`** · a CLI tool for bitstream demuxing (private for now).
-- 🔮 **[Vedic Horoscope App](https://github.com/Hirushikanth/Horoscope)** · Python/FastAPI and React/TypeScript, with **Kalyana Porutham** marriage matching — all 11 checks and 10-point scoring, computed from the NASA JPL DE440 ephemeris via Skyfield.
-- 📊 **[Algorithm Visualizer](https://github.com/Hirushikanth/algorithmVisualizer)** · React 19 + Vite frontend with a Java 17 / Spring Boot backend — an early learning project.
+**Frontend** — React 19 · Vite · Three.js · Tailwind · Zustand · TanStack Query
 
----
+**AI** — LangGraph · Ollama · BM25 · SSE
 
-## 🛠️ Tech Stack
+**Media** — FFmpeg · truehdd · WAV/BW64 · CAF · VBAP
 
-**Languages**
+**Infra** — Docker · Linux · GitHub Actions · Vercel · Render · Neon
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,rust,cpp,cs&theme=dark" alt="Languages"/>
+## 05 / Engineering approach
 
-**Frontend & Backend**
+- **Invariants belong in the database.** Triggers and revoked grants, not service-layer checks.
+- **Derive state; never store a second truth.** Balances are read from the journal.
+- **Local inference is a constraint, not a compromise.** Agent concurrency tuned to one local model.
+- **Parse the bitstream yourself when the SDK is closed.** OAMD and `axml` by hand.
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,nestjs,dotnet,fastapi,electron,tauri&theme=dark" alt="Frontend and backend"/>
-
-**Data & Tooling**
-
-<img src="https://skillicons.dev/icons?i=postgres,prisma,sqlite,supabase,git,github,docker,linux&theme=dark" alt="Data and tooling"/>
-
-**AI & Graphics:** LangGraph · Ollama · Three.js · wgpu
-
----
-
-## 🎓 Education
-
-- 🎓 **BSc (Hons) Software Engineering** · Cardiff Metropolitan University programme, ICBT Campus Colombo
-- 📘 **Higher Diploma in Computing & Software Engineering** · Cardiff Metropolitan University, UK (2025)
-- 🎨 **NVQ Level 4 Graphic Designing** · Government Technical College, Batticaloa (2024)
-
----
-
-## 📊 GitHub Activity
+## 06 / Activity
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="GitHub profile summary: repositories, stars, commits, pull requests, issues and contributions" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=D2693C" alt="GitHub profile summary: repositories, stars, commits, pull requests, issues and contributions" width="100%"/>
 
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="Most used languages by commit"/>
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=A14E22" alt="Most used languages by repository"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=D2693C" alt="Most used languages by commit"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hirushikanth&bg_color=0A0F14&border_color=0F3D3E&title_color=FCE9D8&text_color=7FB3B8&icon_color=D2693C" alt="Most used languages by repository"/>
 
-<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=0A0F14&stroke=0F3D3E&ring=A14E22&fire=A14E22&currStreakLabel=7FB3B8&currStreakNum=FCE9D8&sideNums=FCE9D8&sideLabels=7FB3B8&dates=7FB3B8" alt="Contribution streak"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always up for conversations about software, local AI, audio tech, or building things well. Reach me on [LinkedIn](https://www.linkedin.com/in/hirushikanth/) or by [email](mailto:hirushi123m@gmail.com).
-
-<div align="center">
-
-> *"Curiosity-driven. Build-focused. Always improving."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A14E22,45:0F3D3E,100:0A0F14&height=120&section=footer" alt="Footer" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=Hirushikanth&hide_border=true&background=0A0F14&stroke=0F3D3E&ring=D2693C&fire=D2693C&currStreakLabel=7FB3B8&currStreakNum=FCE9D8&sideNums=FCE9D8&sideLabels=7FB3B8&dates=7FB3B8" alt="Contribution streak"/>
 
 </div>
+
+## Contact
+
+[Email](mailto:hirushi123m@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hirushikanth/) · [llms.txt](llms.txt)
+
+BSc (Hons) Software Engineering — Cardiff Metropolitan University

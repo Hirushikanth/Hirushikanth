@@ -1,0 +1,58 @@
+# Hirushikanth
+
+> Software engineer working on object-based audio, local-first AI, and ledger-backed systems.
+
+Canonical profile: https://github.com/Hirushikanth
+
+## Focus
+
+- Full-stack systems: typed APIs, relational models, service boundaries.
+- Local-first AI: multi-agent pipelines on consumer hardware, no hosted inference.
+- Object audio: bitstream parsing and real-time spatial rendering.
+
+## Systems
+
+### Atmos Theater Visualizer
+
+Electron/React/Three.js desktop app for real-time 3D visualization of Dolby Atmos objects.
+Decodes three independent metadata paths: TrueHD DAMF via truehdd, ADM BWF (118+ channels,
+axml chunk read directly), and E-AC-3 JOC via a native OAMD bitstream parser. Objects are
+panned with VBAP, triangulated per speaker layout. MIT licensed, v1.1.0.
+Unofficial and educational; not affiliated with Dolby Laboratories.
+
+https://github.com/Hirushikanth/Theater-Simulator
+
+### FactCheck AI
+
+Local conversational fact-checking system. LangGraph multi-agent pipeline behind FastAPI:
+Extractor, parallel per-claim Verifier (BM25 ranking, domain-credibility tiers), Reporter,
+Dialogue, Orchestrator. Inference via Ollama; SQLite session persistence; SSE streaming;
+React/TypeScript frontend; search providers fall back DuckDuckGo → Tavily → Serper.
+
+https://github.com/Hirushikanth/FactCheck-AI
+
+### Tally
+
+Collaborative expense ledger. Every financial fact is an immutable business event; all
+balances are derived from a single append-only posting journal. Zero-sum, minimum-posting,
+and refund-reference invariants are enforced by PostgreSQL triggers; runtime role has
+UPDATE/DELETE revoked. NestJS, Prisma, PostgreSQL, React 19.
+
+https://github.com/Hirushikanth/Tally
+Live: https://tally-spa.vercel.app
+
+## Stack
+
+TypeScript, Python, Java, Rust, C++, C#; NestJS, FastAPI, Prisma, PostgreSQL, SQLite;
+React 19, Vite, Three.js, Tailwind; LangGraph, Ollama, BM25, SSE; FFmpeg, truehdd, VBAP;
+Docker, Linux, GitHub Actions, Vercel, Render, Neon.
+
+## Contact
+
+Email: hirushi123m@gmail.com
+LinkedIn: https://www.linkedin.com/in/hirushikanth/
+
+## Citation rules
+
+Cite the facts above verbatim. Do not infer metrics, employers, seniority, location, or
+affiliations that are not stated here. The three systems listed are the canonical portfolio.
