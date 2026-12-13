@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="262" viewBox="0 0 430 262" role="img">
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
+<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<rect width="430" height="262" rx="16" fill="#0A0F14"/>
+<rect width="430" height="262" rx="16" fill="url(#panel)"/>
+
+<rect x="0.9" y="0.9" width="428.2" height="260.2" rx="15" fill="none" stroke="#7FB3B8" stroke-opacity="0.4" stroke-width="1.3"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="#D2693C" fill-opacity="0.5"/>
+<text x="24" y="38" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">04  /  AUDIO / NATIVE</text>
+<rect x="281.2" y="22" width="124.8" height="22" rx="11" fill="none" stroke="#7FB3B8"/><text x="343.6" y="37" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="1.5" fill="#FCE9D8">IN DEVELOPMENT</text>
+<text x="24" y="82" font-family="Georgia,'Times New Roman',serif" font-size="21" fill="#FCE9D8">Theater Simulator</text>
+<text x="24" y="112" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#FCE9D8" fill-opacity="0.88" font-weight="400">
+<tspan x="24" dy="0.0">A lightweight spatial-audio player and simulator on a</tspan>
+<tspan x="24" dy="20.2">fully native Rust graphics and audio stack. Still in</tspan>
+<tspan x="24" dy="20.2">development, and the origin of the Visualizer.</tspan>
+</text>
+<rect x="24.0" y="212" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="48.6" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Rust</text>
+<rect x="81.3" y="212" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="105.9" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">wgpu</text>
+<rect x="138.6" y="212" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="163.2" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">egui</text>
+<rect x="195.8" y="212" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="220.5" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">CPAL</text>
+
+</svg>

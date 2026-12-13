@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" role="img">
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
+<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<rect width="880" height="352" rx="16" fill="#0A0F14"/>
+<rect x="0.75" y="0.75" width="878.5" height="350.5" rx="15.5" fill="url(#panel)" fill-opacity="0.45" stroke="#7FB3B8" stroke-opacity="0.35" stroke-width="1.5"/>
+<text x="30" y="42" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">LANGUAGES</text><rect x="200.0" y="26" width="90.2" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="245.1" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">JavaScript</text>
+<rect x="298.2" y="26" width="90.2" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="343.3" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">TypeScript</text>
+<rect x="396.4" y="26" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="427.9" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Python</text>
+<rect x="467.3" y="26" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="492.0" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Java</text>
+<rect x="524.6" y="26" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="549.2" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Rust</text>
+<rect x="581.9" y="26" width="42.5" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="603.1" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">C++</text>
+<rect x="632.3" y="26" width="35.6" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="650.2" y="42" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">C#</text><text x="30" y="88" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">FRONTEND</text><rect x="200.0" y="72" width="56.1" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="228.1" y="88" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">React</text>
+<rect x="264.1" y="72" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="288.7" y="88" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Vite</text>
+<rect x="321.4" y="72" width="103.8" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="373.3" y="88" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Tailwind CSS</text>
+<rect x="433.2" y="72" width="76.6" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="471.5" y="88" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Electron</text><text x="30" y="134" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">BACKEND</text><rect x="200.0" y="118" width="69.7" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="234.9" y="134" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Node.js</text>
+<rect x="277.7" y="118" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="309.2" y="134" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">NestJS</text>
+<rect x="348.7" y="118" width="69.7" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="383.5" y="134" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">FastAPI</text>
+<rect x="426.4" y="118" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="451.0" y="134" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">.NET</text><text x="30" y="180" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">DATA</text><rect x="200.0" y="164" width="90.2" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="245.1" y="180" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">PostgreSQL</text>
+<rect x="298.2" y="164" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="329.7" y="180" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Prisma</text>
+<rect x="369.1" y="164" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="400.6" y="180" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">SQLite</text><text x="30" y="226" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">AI</text><rect x="200.0" y="210" width="83.4" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="241.7" y="226" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">LangGraph</text>
+<rect x="291.4" y="210" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="322.8" y="226" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Ollama</text>
+<rect x="362.3" y="210" width="90.2" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="407.4" y="226" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Local LLMs</text><text x="30" y="272" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">GRAPHICS &amp; AUDIO</text><rect x="200.0" y="256" width="76.6" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="238.3" y="272" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Three.js</text>
+<rect x="284.6" y="256" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="309.2" y="272" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">wgpu</text>
+<rect x="341.8" y="256" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="366.5" y="272" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">egui</text>
+<rect x="399.1" y="256" width="49.3" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#7FB3B8" stroke-opacity="0.55"/>
+<text x="423.8" y="272" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">CPAL</text><text x="30" y="318" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" letter-spacing="2.5" fill="#D2693C">TOOLING</text><rect x="200.0" y="302" width="42.5" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="221.2" y="318" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Git</text>
+<rect x="250.5" y="302" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="281.9" y="318" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">GitHub</text>
+<rect x="321.4" y="302" width="62.9" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="352.8" y="318" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Docker</text>
+<rect x="392.3" y="302" width="56.1" height="24" rx="12" fill="#0A0F14" fill-opacity="0.7" stroke="#D2693C" stroke-opacity="0.55"/>
+<text x="420.4" y="318" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#FCE9D8">Linux</text>
+
+</svg>

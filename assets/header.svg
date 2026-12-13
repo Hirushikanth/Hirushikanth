@@ -1,55 +1,49 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Hirushikanth — software engineer</title>
-  <desc id="heroDesc">Object audio, local-first AI, and ledger-backed systems.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img">
+<defs>
 
-  <defs>
-    <linearGradient id="tide" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0F3D3E"/>
-      <stop offset=".55" stop-color="#2E6F73"/>
-      <stop offset="1" stop-color="#A14E22"/>
-    </linearGradient>
-    <linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A14E22" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#D2693C"/>
-      <stop offset="1" stop-color="#A14E22" stop-opacity="0"/>
-    </linearGradient>
-    <style>
-      .ribbon { opacity: .22; }
-      @media (prefers-reduced-motion: reduce) {
-        .ribbon { display: none; }
-      }
-    </style>
-  </defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
+<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
 
-  <rect width="1200" height="300" fill="#0A0F14"/>
+</defs>
 
-  <!-- Static fallback: visible whether or not the animation runs. -->
-  <path d="M0 0H1200V150Q900 196 600 172T0 184Z" fill="url(#tide)" opacity=".2"/>
+<rect width="880" height="260" rx="18" fill="#0A0F14"/>
+<rect width="880" height="260" rx="18" fill="url(#glowG)"/>
+<rect width="880" height="260" rx="18" fill="url(#glowL)"/>
+<rect x="0.75" y="0.75" width="878.5" height="258.5" rx="17.5" fill="none" stroke="#7FB3B8" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect x="540.0" y="107.7" width="6.1" height="44.6" rx="2" fill="url(#gold)" opacity="0.71"><animate attributeName="height" values="44.6;32.9;66.8;27.5;44.6" dur="2.24s" repeatCount="indefinite"/><animate attributeName="y" values="107.7;113.6;96.6;116.2;107.7" dur="2.24s" repeatCount="indefinite"/></rect>
+<rect x="551.1" y="103.3" width="6.1" height="53.3" rx="2" fill="url(#gold)" opacity="0.76"><animate attributeName="height" values="53.3;29.9;64.1;28.3;53.3" dur="2.12s" repeatCount="indefinite"/><animate attributeName="y" values="103.3;115.1;97.9;115.9;103.3" dur="2.12s" repeatCount="indefinite"/></rect>
+<rect x="562.1" y="113.0" width="6.1" height="33.9" rx="2" fill="url(#gold)" opacity="0.80"><animate attributeName="height" values="33.9;35.7;63.7;97.6;33.9" dur="1.75s" repeatCount="indefinite"/><animate attributeName="y" values="113.0;112.2;98.1;81.2;113.0" dur="1.75s" repeatCount="indefinite"/></rect>
+<rect x="573.2" y="104.6" width="6.1" height="50.7" rx="2" fill="url(#gold)" opacity="0.84"><animate attributeName="height" values="50.7;87.6;116.8;83.0;50.7" dur="2.08s" repeatCount="indefinite"/><animate attributeName="y" values="104.6;86.2;71.6;88.5;104.6" dur="2.08s" repeatCount="indefinite"/></rect>
+<rect x="584.3" y="66.2" width="6.1" height="127.5" rx="2" fill="url(#gold)" opacity="0.87"><animate attributeName="height" values="127.5;37.0;116.1;60.7;127.5" dur="1.77s" repeatCount="indefinite"/><animate attributeName="y" values="66.2;111.5;72.0;99.7;66.2" dur="1.77s" repeatCount="indefinite"/></rect>
+<rect x="595.4" y="106.9" width="6.1" height="46.3" rx="2" fill="url(#gold)" opacity="0.90"><animate attributeName="height" values="46.3;65.9;118.0;52.8;46.3" dur="2.30s" repeatCount="indefinite"/><animate attributeName="y" values="106.9;97.1;71.0;103.6;106.9" dur="2.30s" repeatCount="indefinite"/></rect>
+<rect x="606.4" y="78.1" width="6.1" height="103.9" rx="2" fill="url(#gold)" opacity="0.92"><animate attributeName="height" values="103.9;75.4;94.1;42.3;103.9" dur="1.67s" repeatCount="indefinite"/><animate attributeName="y" values="78.1;92.3;82.9;108.8;78.1" dur="1.67s" repeatCount="indefinite"/></rect>
+<rect x="617.5" y="100.4" width="6.1" height="59.3" rx="2" fill="url(#gold)" opacity="0.94"><animate attributeName="height" values="59.3;111.4;83.6;71.2;59.3" dur="2.30s" repeatCount="indefinite"/><animate attributeName="y" values="100.4;74.3;88.2;94.4;100.4" dur="2.30s" repeatCount="indefinite"/></rect>
+<rect x="628.6" y="86.0" width="6.1" height="87.9" rx="2" fill="url(#gold)" opacity="0.95"><animate attributeName="height" values="87.9;70.8;126.1;115.4;87.9" dur="1.89s" repeatCount="indefinite"/><animate attributeName="y" values="86.0;94.6;67.0;72.3;86.0" dur="1.89s" repeatCount="indefinite"/></rect>
+<rect x="639.6" y="78.9" width="6.1" height="102.1" rx="2" fill="url(#gold)" opacity="0.95"><animate attributeName="height" values="102.1;96.6;135.9;119.6;102.1" dur="1.95s" repeatCount="indefinite"/><animate attributeName="y" values="78.9;81.7;62.0;70.2;78.9" dur="1.95s" repeatCount="indefinite"/></rect>
+<rect x="650.7" y="56.5" width="6.1" height="147.1" rx="2" fill="url(#gold)" opacity="0.95"><animate attributeName="height" values="147.1;50.5;84.1;122.1;147.1" dur="1.78s" repeatCount="indefinite"/><animate attributeName="y" values="56.5;104.7;87.9;68.9;56.5" dur="1.78s" repeatCount="indefinite"/></rect>
+<rect x="661.8" y="84.7" width="6.1" height="90.7" rx="2" fill="url(#gold)" opacity="0.94"><animate attributeName="height" values="90.7;41.1;110.4;121.0;90.7" dur="2.29s" repeatCount="indefinite"/><animate attributeName="y" values="84.7;109.5;74.8;69.5;84.7" dur="2.29s" repeatCount="indefinite"/></rect>
+<rect x="672.9" y="65.1" width="6.1" height="129.8" rx="2" fill="url(#gold)" opacity="0.92"><animate attributeName="height" values="129.8;69.5;110.4;99.6;129.8" dur="2.30s" repeatCount="indefinite"/><animate attributeName="y" values="65.1;95.3;74.8;80.2;65.1" dur="2.30s" repeatCount="indefinite"/></rect>
+<rect x="683.9" y="89.2" width="6.1" height="81.6" rx="2" fill="url(#gold)" opacity="0.90"><animate attributeName="height" values="81.6;121.2;132.0;83.4;81.6" dur="2.40s" repeatCount="indefinite"/><animate attributeName="y" values="89.2;69.4;64.0;88.3;89.2" dur="2.40s" repeatCount="indefinite"/></rect>
+<rect x="695.0" y="110.7" width="6.1" height="38.7" rx="2" fill="url(#gold)" opacity="0.87"><animate attributeName="height" values="38.7;101.6;96.3;130.3;38.7" dur="2.59s" repeatCount="indefinite"/><animate attributeName="y" values="110.7;79.2;81.8;64.9;110.7" dur="2.59s" repeatCount="indefinite"/></rect>
+<rect x="706.1" y="101.5" width="6.1" height="56.9" rx="2" fill="url(#gold)" opacity="0.84"><animate attributeName="height" values="56.9;66.3;92.3;32.8;56.9" dur="2.15s" repeatCount="indefinite"/><animate attributeName="y" values="101.5;96.9;83.8;113.6;101.5" dur="2.15s" repeatCount="indefinite"/></rect>
+<rect x="717.1" y="108.6" width="6.1" height="42.7" rx="2" fill="url(#gold)" opacity="0.80"><animate attributeName="height" values="42.7;38.4;33.4;93.8;42.7" dur="1.76s" repeatCount="indefinite"/><animate attributeName="y" values="108.6;110.8;113.3;83.1;108.6" dur="1.76s" repeatCount="indefinite"/></rect>
+<rect x="728.2" y="107.5" width="6.1" height="45.0" rx="2" fill="url(#gold)" opacity="0.76"><animate attributeName="height" values="45.0;56.1;93.3;32.1;45.0" dur="2.14s" repeatCount="indefinite"/><animate attributeName="y" values="107.5;101.9;83.3;114.0;107.5" dur="2.14s" repeatCount="indefinite"/></rect>
+<rect x="739.3" y="99.5" width="6.1" height="61.0" rx="2" fill="url(#gold)" opacity="0.72"><animate attributeName="height" values="61.0;84.1;79.7;82.8;61.0" dur="1.93s" repeatCount="indefinite"/><animate attributeName="y" values="99.5;87.9;90.2;88.6;99.5" dur="1.93s" repeatCount="indefinite"/></rect>
+<rect x="750.4" y="107.4" width="6.1" height="45.1" rx="2" fill="url(#gold)" opacity="0.67"><animate attributeName="height" values="45.1;41.7;73.4;77.8;45.1" dur="1.78s" repeatCount="indefinite"/><animate attributeName="y" values="107.4;109.1;93.3;91.1;107.4" dur="1.78s" repeatCount="indefinite"/></rect>
+<rect x="761.4" y="117.0" width="6.1" height="26.0" rx="2" fill="url(#gold)" opacity="0.62"><animate attributeName="height" values="26.0;28.9;29.0;41.8;26.0" dur="2.31s" repeatCount="indefinite"/><animate attributeName="y" values="117.0;115.6;115.5;109.1;117.0" dur="2.31s" repeatCount="indefinite"/></rect>
+<rect x="772.5" y="117.6" width="6.1" height="24.9" rx="2" fill="url(#gold)" opacity="0.57"><animate attributeName="height" values="24.9;14.1;31.4;29.3;24.9" dur="2.28s" repeatCount="indefinite"/><animate attributeName="y" values="117.6;123.0;114.3;115.3;117.6" dur="2.28s" repeatCount="indefinite"/></rect>
+<rect x="783.6" y="100.1" width="6.1" height="59.8" rx="2" fill="url(#gold)" opacity="0.60"><animate attributeName="height" values="59.8;47.6;39.4;44.2;59.8" dur="2.41s" repeatCount="indefinite"/><animate attributeName="y" values="100.1;106.2;110.3;107.9;100.1" dur="2.41s" repeatCount="indefinite"/></rect>
+<rect x="794.6" y="119.2" width="6.1" height="21.6" rx="2" fill="url(#gold)" opacity="0.65"><animate attributeName="height" values="21.6;68.8;62.1;67.4;21.6" dur="2.56s" repeatCount="indefinite"/><animate attributeName="y" values="119.2;95.6;99.0;96.3;119.2" dur="2.56s" repeatCount="indefinite"/></rect>
+<rect x="805.7" y="106.5" width="6.1" height="47.0" rx="2" fill="url(#gold)" opacity="0.70"><animate attributeName="height" values="47.0;47.5;28.3;62.7;47.0" dur="1.67s" repeatCount="indefinite"/><animate attributeName="y" values="106.5;106.3;115.8;98.6;106.5" dur="1.67s" repeatCount="indefinite"/></rect>
+<rect x="816.8" y="115.3" width="6.1" height="29.4" rx="2" fill="url(#gold)" opacity="0.74"><animate attributeName="height" values="29.4;39.8;36.4;49.4;29.4" dur="1.66s" repeatCount="indefinite"/><animate attributeName="y" values="115.3;110.1;111.8;105.3;115.3" dur="1.66s" repeatCount="indefinite"/></rect>
+<rect x="827.9" y="116.4" width="6.1" height="27.2" rx="2" fill="url(#gold)" opacity="0.78"><animate attributeName="height" values="27.2;39.5;35.4;56.8;27.2" dur="1.63s" repeatCount="indefinite"/><animate attributeName="y" values="116.4;110.3;112.3;101.6;116.4" dur="1.63s" repeatCount="indefinite"/></rect>
+<rect x="838.9" y="76.4" width="6.1" height="107.2" rx="2" fill="url(#gold)" opacity="0.82"><animate attributeName="height" values="107.2;84.1;42.8;52.0;107.2" dur="2.02s" repeatCount="indefinite"/><animate attributeName="y" values="76.4;87.9;108.6;104.0;76.4" dur="2.02s" repeatCount="indefinite"/></rect>
+<text x="48" y="78" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="3.5" fill="#D2693C">SOFTWARE ENGINEER</text>
+<text x="46" y="142" font-family="Georgia,'Times New Roman',serif" font-size="68" fill="#FCE9D8">Hirushikanth</text>
+<text x="48" y="182" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#7FB3B8" letter-spacing="0.5">Full-Stack  ·  AI Systems  ·  Spatial Audio</text>
+<rect x="48" y="204" width="64" height="3" rx="1.5" fill="#D2693C"/>
+<rect x="120" y="204" width="14" height="3" rx="1.5" fill="#7FB3B8"/>
 
-  <g class="ribbon" aria-hidden="true">
-    <path fill="url(#tide)" d="M0 0H1200V128Q900 176 600 150T0 168Z">
-      <animate attributeName="d" dur="24s" repeatCount="indefinite" calcMode="spline"
-        keyTimes="0;0.333;0.667;1" keySplines=".2 0 .2 1;.2 0 .2 1;.2 0 .2 1"
-        values="M0 0H1200V128Q900 176 600 150T0 168Z;M0 0H1200V150Q900 142 600 160T0 140Z;M0 0H1200V132Q900 170 600 138T0 172Z;M0 0H1200V128Q900 176 600 150T0 168Z"/>
-    </path>
-    <path fill="url(#tide)" d="M0 0H1200V166Q900 210 600 184T0 200Z">
-      <animate attributeName="d" dur="24s" begin="-12s" repeatCount="indefinite" calcMode="spline"
-        keyTimes="0;0.333;0.667;1" keySplines=".2 0 .2 1;.2 0 .2 1;.2 0 .2 1"
-        values="M0 0H1200V166Q900 210 600 184T0 200Z;M0 0H1200V188Q900 160 600 178T0 158Z;M0 0H1200V172Q900 200 600 192T0 176Z;M0 0H1200V166Q900 210 600 184T0 200Z"/>
-    </path>
-  </g>
-
-  <text x="600" y="62" text-anchor="middle" fill="#E8A067"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="15" letter-spacing="7">SOFTWARE ENGINEER</text>
-
-  <g transform="translate(600 158) scale(1.7)">
-    <path fill="#FCE9D8" d="M-174.6 0H-179.9V-44.8H-174.6V-24.2H-153.8V-44.8H-148.5V0H-153.8V-23.6H-174.6Z M-133 0Q-135.6 0 -137 -1.2Q-138.4 -2.3 -138.4 -3.5L-138.5 -4.5V-32H-134V-4.5Q-134 -2.7 -133.3 -1.7Q-132.5 -0.7 -131.8 -0.6L-131.1 -0.5H-129.1V0ZM-138.1 -39.2Q-138.9 -39.9 -138.9 -41.1Q-138.9 -42.2 -138.1 -43Q-137.3 -43.8 -136.2 -43.8Q-135 -43.8 -134.2 -43Q-133.4 -42.2 -133.4 -41.1Q-133.4 -39.9 -134.2 -39.2Q-135 -38.4 -136.2 -38.4Q-137.3 -38.4 -138.1 -39.2Z M-109.8 -29.2V-30.6Q-112.7 -29.4 -115.1 -26Q-117.4 -22.5 -117.6 -19.4V0H-122V-32H-117.6V-21.8Q-116.5 -25.5 -113.7 -28.8Q-110.8 -32.1 -107.1 -32.3H-106.9Q-105.6 -32.3 -104.7 -31.4Q-103.9 -30.5 -103.9 -29.2Q-103.9 -28 -104.7 -27.1Q-105.6 -26.3 -106.9 -26.3Q-108.2 -26.3 -109 -27.1Q-109.8 -28 -109.8 -29.2Z M-91.4 -7.4Q-91.4 -2.3 -88.7 -0.9Q-87.4 -0.3 -85.4 -0.3Q-81.4 -0.3 -78.2 -3.3Q-75.1 -6.4 -74.8 -9V-32H-70.3V-4.5Q-70.3 -2.7 -69.6 -1.7Q-68.9 -0.7 -68.1 -0.6L-67.4 -0.5H-65.4V0H-69.3Q-71.9 0 -73.3 -1.2Q-74.7 -2.3 -74.8 -3.5L-74.8 -4.5V-7.3Q-76 -4.5 -78.9 -2.1Q-81.9 0.3 -85.3 0.3Q-88.8 0.3 -91 -0.4Q-93.2 -1.1 -94.2 -2.3Q-95.9 -4.3 -95.9 -7.4V-32H-91.4Z M-40.3 -29.8Q-41.3 -30.6 -43.6 -31.2Q-45.9 -31.7 -47 -31.7Q-48.2 -31.7 -48.4 -31.7Q-51.8 -31.7 -53.4 -30Q-54.9 -28.3 -54.9 -26.2Q-54.9 -24.1 -53.6 -22.6Q-52.2 -21.2 -50.2 -20.4Q-48.2 -19.6 -45.9 -18.6Q-43.5 -17.5 -41.5 -16.5Q-39.5 -15.4 -38.1 -13.4Q-36.8 -11.4 -36.8 -8.4Q-36.8 -5.4 -38.9 -3.3Q-41 -1.2 -43.6 -0.4Q-46.2 0.3 -49.2 0.3Q-55.7 0.3 -59 -2.6L-58.6 -3Q-57.3 -1.8 -54.8 -1Q-52.3 -0.3 -49.9 -0.3Q-46.1 -0.3 -43.7 -2.3Q-41.2 -4.4 -41.2 -7.5Q-41.2 -10.6 -43.1 -12.5Q-44.9 -14.4 -47.6 -15.5Q-50.2 -16.5 -52.9 -17.6Q-55.6 -18.6 -57.5 -20.5Q-59.3 -22.4 -59.3 -24.9Q-59.3 -27.4 -58.2 -29Q-57 -30.5 -55.1 -31.2Q-51.8 -32.3 -48.6 -32.3Q-43.1 -32.3 -40 -30.2Z M-3.2 0Q-5.8 0 -7.2 -1.2Q-8.6 -2.3 -8.6 -3.5L-8.7 -4.5V-24.6Q-8.7 -29.7 -11.4 -31.1Q-12.7 -31.7 -14.7 -31.7Q-18.6 -31.7 -21.8 -28.5Q-25 -25.3 -25 -22.7V0H-29.4V-47.9H-25V-24.7Q-23.9 -27.5 -21.1 -29.9Q-18.2 -32.3 -14.6 -32.3Q-8.4 -32.3 -6.3 -30.1Q-4.2 -28 -4.2 -24.6V-4.5Q-4.2 -2.7 -3.5 -1.7Q-2.8 -0.7 -2 -0.6L-1.3 -0.5H0.7V0Z M14 0Q11.3 0 10 -1.2Q8.6 -2.3 8.5 -3.5L8.4 -4.5V-32H12.9V-4.5Q12.9 -2.7 13.7 -1.7Q14.4 -0.7 15.1 -0.6L15.9 -0.5H17.9V0ZM8.8 -39.2Q8.1 -39.9 8.1 -41.1Q8.1 -42.2 8.8 -43Q9.6 -43.8 10.8 -43.8Q11.9 -43.8 12.7 -43Q13.5 -42.2 13.5 -41.1Q13.5 -39.9 12.7 -39.2Q11.9 -38.4 10.8 -38.4Q9.6 -38.4 8.8 -39.2Z M30 -48V-16.1L44.1 -32H44.7L34.3 -20.2L48.1 0H43.6L31.7 -17.4L30 -15.4V0H25.5V-48Z M81.9 0Q77.5 0 75.9 -1.7Q74.4 -3.1 74.4 -4.1V-5.4Q71.3 0.3 64.4 0.3Q56.3 0.3 55.2 -7Q55.1 -7.8 55.1 -8.6Q55.1 -9.4 55.4 -10.4Q55.6 -11.3 56.8 -12.5Q59.3 -14.8 67.5 -15.3Q69.6 -15.5 71.3 -15.5Q73 -15.5 74.4 -15.4V-26Q74.3 -26 74.4 -26.6Q74.6 -27.1 74.2 -28Q73.9 -28.9 73.3 -29.7Q72.7 -30.5 71.2 -31.1Q69.8 -31.7 67.4 -31.7Q65 -31.7 61.9 -30.9Q58.7 -30 57.2 -29.2L57 -29.6Q62.7 -32.3 68.5 -32.3Q75.1 -32.3 77.2 -29.9Q78.9 -28 78.9 -26V-4.5Q78.9 -2.7 79.6 -1.7Q80.4 -0.7 81.2 -0.6L81.9 -0.5H83.8V0ZM65.4 -0.3Q68.8 -0.3 71.5 -2.6Q74.2 -4.9 74.4 -7.1V-14.8Q72.7 -15 70.9 -15Q69.2 -15 67.5 -14.8Q62.6 -14.2 61.1 -12.6Q59.6 -11 59.6 -8.2Q59.6 -7.7 59.7 -7Q60.3 -0.3 65.4 -0.3Z M117.1 0Q114.5 0 113.1 -1.2Q111.7 -2.3 111.7 -3.5L111.6 -4.5V-24.6Q111.6 -29.7 109 -31.1Q107.6 -31.7 105.7 -31.7Q101.6 -31.7 98.3 -28.5Q95 -25.3 95 -22.7V0H90.6V-32H95V-24.7Q96.1 -27.5 99.1 -29.9Q102 -32.3 105.5 -32.3Q109.1 -32.3 111.3 -31.6Q113.5 -30.9 114.5 -29.7Q116.1 -27.7 116.1 -24.6V-4.5Q116.1 -2.7 116.8 -1.7Q117.6 -0.7 118.3 -0.6L119 -0.5H121V0Z M127.1 -31.5V-32H128.4V-38.4H132.9V-32H142.7V-31.5H132.9V-8.2Q132.9 -4 133.9 -2.2Q134.8 -0.3 137.8 -0.3Q140.7 -0.3 143.8 -1.5L144 -1Q140.8 0.2 136.7 0.2Q132.5 0.2 130.5 -1.5Q128.4 -3.2 128.4 -8.3V-31.5Z M177 0Q174.3 0 173 -1.2Q171.6 -2.3 171.5 -3.5L171.5 -4.5V-24.6Q171.5 -29.7 168.8 -31.1Q167.5 -31.7 165.5 -31.7Q161.5 -31.7 158.4 -28.5Q155.2 -25.3 155.2 -22.7V0H150.7V-47.9H155.2V-24.7Q156.2 -27.5 159.1 -29.9Q162 -32.3 165.6 -32.3Q171.8 -32.3 173.9 -30.1Q175.9 -28 175.9 -24.6V-4.5Q175.9 -2.7 176.7 -1.7Q177.4 -0.7 178.1 -0.6L178.9 -0.5H180.9V0Z"/>
-  </g>
-
-  <text x="600" y="222" text-anchor="middle" fill="#7FB3B8"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="29" letter-spacing="2">OBJECT AUDIO · LOCAL AI · LEDGERS</text>
-
-  <rect x="360" y="258" width="480" height="1" fill="url(#hairline)"/>
 </svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img">
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
+<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<text x="2" y="26" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#D2693C">03</text>
+<text x="0" y="54" font-family="Georgia,'Times New Roman',serif" font-size="30" fill="#FCE9D8">More Experiments</text>
+<rect x="257" y="45" width="623" height="1.5" fill="#6A2E14"/>
+<rect x="257" y="44.5" width="60" height="2.5" rx="1" fill="#D2693C"/>
+
+</svg>

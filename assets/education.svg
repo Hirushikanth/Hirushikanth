@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" role="img">
+<defs>
+
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
+<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
+
+</defs>
+
+<rect width="880" height="160" rx="16" fill="#0A0F14"/>
+<rect x="0.75" y="0.75" width="878.5" height="158.5" rx="15.5" fill="url(#panel)" fill-opacity="0.45" stroke="#7FB3B8" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect x="141" y="40" width="2" height="72" fill="#7FB3B8" fill-opacity="0.4"/><text x="112" y="44" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#D2693C">2026</text><circle cx="142" cy="40" r="6" fill="#0A0F14" stroke="#D2693C" stroke-width="2"/><text x="172" y="44" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#FCE9D8">BSc (Hons) Software Engineering</text><text x="172" y="66" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#7FB3B8">Cardiff Metropolitan University programme  ·  ICBT Campus Colombo</text><text x="112" y="116" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#D2693C">2025</text><circle cx="142" cy="112" r="6" fill="#0A0F14" stroke="#D2693C" stroke-width="2"/><text x="172" y="116" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#FCE9D8">Higher Diploma in Computing &amp; Software Engineering</text><text x="172" y="138" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#7FB3B8">Cardiff Metropolitan University, UK</text>
+
+</svg>
