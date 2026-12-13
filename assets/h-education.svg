@@ -1,16 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img">
-<defs>
-
-<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
-<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1F0E" stop-opacity="0.95"/><stop offset="1" stop-color="#3B1F0E" stop-opacity="0.35"/></linearGradient>
-<radialGradient id="glowG" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#A14E22" stop-opacity="0.30"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
-<radialGradient id="glowL" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#2E6F73" stop-opacity="0.42"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></radialGradient>
-
-</defs>
-
-<text x="2" y="26" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#D2693C">05</text>
-<text x="0" y="54" font-family="Georgia,'Times New Roman',serif" font-size="30" fill="#FCE9D8">Education</text>
-<rect x="155" y="45" width="725" height="1.5" fill="#6A2E14"/>
-<rect x="155" y="44.5" width="60" height="2.5" rx="1" fill="#D2693C"/>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-label="Education"><title>Education</title><defs>
+<linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#7FB3B8" stop-opacity="0"/><stop offset=".15" stop-color="#7FB3B8" stop-opacity=".5"/><stop offset=".85" stop-color="#2E6F73" stop-opacity=".45"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#D2693C"/><stop offset="1" stop-color="#D2693C" stop-opacity="0"/></linearGradient>
+<linearGradient id="flare" x1="0" x2="1"><stop offset="0" stop-color="#E8A067" stop-opacity="0"/><stop offset=".5" stop-color="#FCE9D8" stop-opacity=".95"/><stop offset="1" stop-color="#E8A067" stop-opacity="0"/></linearGradient>
+<radialGradient id="gW" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D2693C" stop-opacity=".36"/><stop offset=".55" stop-color="#A14E22" stop-opacity=".12"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="gC" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2E6F73" stop-opacity=".5"/><stop offset=".6" stop-color="#0F3D3E" stop-opacity=".28"/><stop offset="1" stop-color="#0F3D3E" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#0A0F14" stop-opacity="0"/><stop offset="1" stop-color="#0A0F14" stop-opacity=".78"/></radialGradient>
+<filter id="blur2" x="-20%" y="-400%" width="140%" height="900%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="blur6" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix type="matrix" values="0 0 0 0 .99  0 0 0 0 .91  0 0 0 0 .85  1.6 0 0 0 -.62"/></filter>
+</defs><g transform="translate(34,32)"><circle r="9" fill="none" stroke="#D2693C" stroke-width="1.5"/><g stroke="#E8A067" stroke-width="1" opacity=".8"><path d="M-9 0H9M-4.5 -7.8L4.5 7.8M-4.5 7.8L4.5 -7.8"/><animateTransform attributeName="transform" type="rotate" values="0;360" dur="14s" repeatCount="indefinite"/></g><circle r="2.2" fill="#FCE9D8"/></g><text x="58" y="40" font-family="Georgia,'Times New Roman',serif" font-size="27" fill="#FCE9D8" text-anchor="start" letter-spacing="0" font-weight="normal" font-style="italic" opacity="1">Education</text><text x="848" y="38" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#7FB3B8" text-anchor="end" letter-spacing="1.5" font-weight="normal" font-style="normal" opacity="0.75">TC 00:03:40:00</text><rect x="20" y="53" width="840" height="1" fill="url(#hair)"/><circle cy="53.5" r="6" fill="#E8A067" opacity=".22"><animate attributeName="cx" values="20;860" dur="9s" repeatCount="indefinite"/></circle><circle cy="53.5" r="2" fill="#E8A067"><animate attributeName="cx" values="20;860" dur="9s" repeatCount="indefinite"/></circle></svg>

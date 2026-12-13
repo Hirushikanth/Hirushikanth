@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="190" height="46" viewBox="0 0 190 46" role="img">
-<defs>
-
-</defs>
-
-<rect x="1" y="1" width="188" height="44" rx="23" fill="#D2693C" stroke="#D2693C" stroke-opacity="0.8" stroke-width="1.5"/>
-<text x="95.0" y="29" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="0.6" fill="#0A0F14">Email  ↗</text>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="46" viewBox="0 0 110 46" role="img" aria-label="Email"><title>Email</title><defs>
+<linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#7FB3B8" stop-opacity="0"/><stop offset=".15" stop-color="#7FB3B8" stop-opacity=".5"/><stop offset=".85" stop-color="#2E6F73" stop-opacity=".45"/><stop offset="1" stop-color="#2E6F73" stop-opacity="0"/></linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A067"/><stop offset="1" stop-color="#A14E22"/></linearGradient>
+<linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#D2693C"/><stop offset="1" stop-color="#D2693C" stop-opacity="0"/></linearGradient>
+<linearGradient id="flare" x1="0" x2="1"><stop offset="0" stop-color="#E8A067" stop-opacity="0"/><stop offset=".5" stop-color="#FCE9D8" stop-opacity=".95"/><stop offset="1" stop-color="#E8A067" stop-opacity="0"/></linearGradient>
+<radialGradient id="gW" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D2693C" stop-opacity=".36"/><stop offset=".55" stop-color="#A14E22" stop-opacity=".12"/><stop offset="1" stop-color="#A14E22" stop-opacity="0"/></radialGradient>
+<radialGradient id="gC" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2E6F73" stop-opacity=".5"/><stop offset=".6" stop-color="#0F3D3E" stop-opacity=".28"/><stop offset="1" stop-color="#0F3D3E" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#0A0F14" stop-opacity="0"/><stop offset="1" stop-color="#0A0F14" stop-opacity=".78"/></radialGradient>
+<filter id="blur2" x="-20%" y="-400%" width="140%" height="900%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="blur6" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix type="matrix" values="0 0 0 0 .99  0 0 0 0 .91  0 0 0 0 .85  1.6 0 0 0 -.62"/></filter>
+</defs><rect x="1" y="1" width="108" height="44" rx="22" fill="#0F3D3E" fill-opacity=".55" stroke="#A14E22" stroke-width="1.5"/><circle cx="22" cy="23" r="3.2" fill="#D2693C"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle><text x="36" y="28" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#FCE9D8" text-anchor="start" letter-spacing="0.6" font-weight="600" font-style="normal" opacity="1">Email</text></svg>
